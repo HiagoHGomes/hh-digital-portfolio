@@ -1,32 +1,39 @@
-# React + TypeScript + Vite
+# H&H Soluções Digitais — Website & Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Website profissional desenvolvido para apresentar a H&H Soluções Digitais, seus serviços, projetos e a trajetória profissional de Hiago Henrique Gomes.
 
-Currently, two official plugins are available:
+O projeto foi desenvolvido com dois objetivos: funcionar como portfólio profissional para apresentação a recrutadores e, ao mesmo tempo, como uma landing page comercial para divulgação dos serviços da H&H a pequenos e médios negócios.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🎯 Objetivos
 
-## React Compiler
+- Apresentar minha experiência profissional e conhecimentos técnicos;
+- Demonstrar projetos desenvolvidos;
+- Apresentar os serviços oferecidos pela H&H Soluções Digitais;
+- Criar uma presença digital profissional para a marca;
+- Facilitar o contato com potenciais clientes e recrutadores.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🎨 Design
 
-## Expanding the Oxlint configuration
+O layout e a identidade visual foram desenvolvidos com auxílio do Figma e Google Stitch, utilizando referências de interfaces modernas, minimalistas e voltadas para produtos digitais.
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+## 🛠️ Tecnologias
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+- React
+- TypeScript
+- Tailwind CSS
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## 🚀 Deploy
+
+GitHub Pages
+
+## 📌 Sobre o projeto
+
+Este projeto também faz parte do meu processo de desenvolvimento profissional, servindo como um exercício prático de UI/UX, arquitetura de componentes, desenvolvimento Front-end, responsividade e publicação de aplicações web.
+
+A proposta é transformar o conceito visual desenvolvido no Figma em uma aplicação real, utilizando React e TypeScript.
+
+---
+
+**Hiago Henrique Gomes**  
+Desenvolvedor de Sistemas Web e Desktops
+H&H Soluções Digitais
